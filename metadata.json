@@ -1,0 +1,6 @@
+{
+  "name": "CareerIntel AI",
+  "description": "AI-powered Career Intelligence Platform with real-time job market analytics, trending skills tracking, and personalized job matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Analytics", "Job Search", "Salary Intelligence"]
+}
